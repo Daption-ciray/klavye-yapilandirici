@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Klavye yapılandırıcı</title>
+  </head>
+  <body>
+    <main class="workbench">
+      <section class="stage" aria-label="Klavyenin üç boyutlu görünümü">
+        <canvas class="stage__canvas" id="stage-canvas"></canvas>
+        <p class="stage__status" id="stage-status" role="status">Model yükleniyor</p>
+        <label class="explode-switch">
+          <input type="checkbox" id="explode-toggle" />
+          <span class="explode-switch__track" aria-hidden="true"></span>
+          <span>Katmanları ayır</span>
+        </label>
+      </section>
+      <aside class="build-sheet" id="build-sheet" aria-label="Parça seçimi"></aside>
+    </main>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

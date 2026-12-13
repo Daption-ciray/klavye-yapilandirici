@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.DS_Store
+
+# Keychron's design files and the model converted from them are under the
+# Keychron Source-Available License, which does not allow passing them on.
+# Each person downloads the files from Keychron and converts them locally
+# (see README).
+cad-source/
+public/models/*.glb
